@@ -1,0 +1,394 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    background-image: url("../images/campus.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Background Video */
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Dark Overlay */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+        background: rgba(25, 18, 12, 0.441);
+
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.universe-navbar {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    min-height: 110px;
+    padding: 20px 0;
+    margin-bottom: 10px;
+}
+
+.navbar-container {
+    width: 90%;
+    max-width: 1720px;
+    margin: auto;
+}
+
+
+/* LOGO */
+
+.universe-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    margin-right: 40px;
+}
+
+.universe-brand:hover {
+    color: white;
+}
+
+.logo-shield {
+    width: 60px;
+    height: 66px;
+
+    border: 2px solid white;
+    border-radius: 5px 5px 25px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: white;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.brand-subtitle {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 7px;
+}
+
+
+/* NAVIGATION LINKS */
+
+.universe-navbar .navbar-nav {
+    gap: 25px;
+}
+
+.universe-navbar .nav-link {
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.universe-navbar .nav-link:hover {
+    color: #e8d2a9;
+}
+
+/* Dropdown Arrow */
+
+.universe-navbar .dropdown-toggle::after {
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* Dropdown Menu */
+
+.universe-navbar .dropdown-menu {
+    background: #29251f;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 0;
+}
+
+.universe-navbar .dropdown-item {
+    color: white;
+    padding: 10px 18px;
+}
+
+.universe-navbar .dropdown-item:hover {
+    background: #514638;
+    color: white;
+}
+
+/* Admissions */
+
+.admissions-item {
+    margin-left: 20px;
+}
+
+.universe-navbar .admissions-btn {
+    border: 1px solid white;
+    padding: 18px 28px !important;
+    min-width: 165px;
+    text-align: center;
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    min-height: calc(100vh - 140px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    text-align: center;
+
+    padding: 0 20px 180px;
+}
+
+/* Small Label */
+
+.hero-label {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    margin-top: 0;
+    margin-bottom: 38px;
+}
+
+/* Main Heading */
+
+.hero-content h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(55px, 6.2vw, 112px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: 1px;
+
+    color: white;
+    margin-bottom: 35px;
+}
+
+/* Apply Button */
+
+.apply-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 230px;
+    min-height: 80px;
+
+    padding: 20px 35px;
+
+    background: #f2e6d1;
+    color: #211c17;
+
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background: #d6bd96;
+    color: #211c17;
+}
+
+
+/* =========================
+   EXPLORE BELOW
+========================= */
+
+.explore-section {
+    position: absolute;
+    z-index: 3;
+
+    bottom: 55px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.explore-section:hover {
+    color: #e8d2a9;
+}
+
+/* Scroll Indicator */
+
+.scroll-indicator {
+    width: 33px;
+    height: 53px;
+
+    border: 1px solid white;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+
+    padding-top: 8px;
+}
+
+.scroll-dot {
+    width: 4px;
+    height: 9px;
+    background: white;
+    border-radius: 5px;
+
+    animation: scrollDown 1.5s infinite;
+}
+
+@keyframes scrollDown {
+
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(18px);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   VIDEO CONTROL
+========================= */
+
+.video-control {
+    position: absolute;
+    z-index: 3;
+
+    right: 5%;
+    bottom: 55px;
+
+    padding: 14px 22px;
+
+    color: white;
+    background: rgba(0,0,0,0.15);
+
+    border: 1px solid white;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.video-control:hover {
+    background: white;
+    color: #211c17;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    min-height: 400px;
+    padding: 100px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f7f4ef;
+    color: #29251f;
+}
+
+.section-label {
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    color: #9a7850;
+}
+
+.about-section h2 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.about-section p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #666;
+}
